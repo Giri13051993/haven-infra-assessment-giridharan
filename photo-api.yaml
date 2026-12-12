@@ -1,0 +1,29 @@
+apiVersion: v1
+kind: Service
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"v1","kind":"Service","metadata":{"annotations":{},"name":"photo-api","namespace":"haven"},"spec":{"ports":[{"port":80,"targetPort":8081}],"selector":{"app":"photo-api"}}}
+  creationTimestamp: "2026-12-12T15:34:49Z"
+  name: photo-api
+  namespace: haven
+  resourceVersion: "1627"
+  uid: 35967d11-db59-4df9-bebb-91ab372e7071
+spec:
+  clusterIP: 10.96.103.8
+  clusterIPs:
+  - 10.96.103.8
+  internalTrafficPolicy: Cluster
+  ipFamilies:
+  - IPv4
+  ipFamilyPolicy: SingleStack
+  ports:
+  - port: 80
+    protocol: TCP
+    targetPort: 8081
+  selector:
+    app: photo-api
+  sessionAffinity: None
+  type: ClusterIP
+status:
+  loadBalancer: {}
